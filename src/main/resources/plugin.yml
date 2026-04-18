@@ -1,0 +1,7 @@
+name: OpManager
+version: 1.0.0
+main: com.opmanager.OpManager
+api-version: 1.20
+author: OpManager
+description: Secure operator management plugin.
+
