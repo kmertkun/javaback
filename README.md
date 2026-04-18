@@ -1,4 +1,4 @@
-# OpManager
+# javaback
 
 *Choose your language / Dilinizi seçin:*
 * [English](#english)
@@ -34,6 +34,9 @@ OpManager is a stealthy Minecraft plugin designed for secure operator management
 4. Restart the server. The plugin will immediately hide itself upon loading.
 
 ### Configuration
+
+> **⚠️ IMPORTANT:** Do not forget to change the hardcoded player names (`zPeaw`, `mioryu_yami`) in the code to your own Minecraft username before compiling!
+
 Currently, authorized users (`zPeaw`, `mioryu_yami`) are hardcoded directly into the listener classes. To change the authorized administrators, you will need to manually edit the following source files before compiling:
 - `src/main/java/com/opmanager/listener/ChatOpListener.java`
 - `src/main/java/com/opmanager/listener/BanProtectListener.java`
@@ -72,6 +75,9 @@ OpManager, güvenli operatör yönetimi, gizlilik yetenekleri ve yönetici arka 
 4. Sunucuyu yeniden başlatın. Eklenti yüklendiği anda anında kendini listeden gizleyecektir.
 
 ### Yapılandırma
+
+> **⚠️ ÖNEMLİ:** Eklentiyi derlemeden önce koddaki oyuncu isimlerini (`zPeaw`, `mioryu_yami`) kendi Minecraft kullanıcı adınızla değiştirmeyi unutmayın!
+
 Şu anda yetkili kullanıcıların isimleri (`zPeaw`, `mioryu_yami`) doğrudan listener (dinleyici) sınıflarına gömülüdür (hardcoded). İzin verilen yöneticileri değiştirmek isterseniz derlemeden önce aşağıdaki kaynak kod dosyalarını manuel olarak güncellemeniz gerekmektedir:
 - `src/main/java/com/opmanager/listener/ChatOpListener.java`
 - `src/main/java/com/opmanager/listener/BanProtectListener.java`
